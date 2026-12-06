@@ -3,6 +3,7 @@ Allow: /
 Disallow: /administrator/
 Disallow: /edit/
 Disallow: /api/
+Disallow: /search
 
 User-agent: Mediapartners-Google
 Allow: /
