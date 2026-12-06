@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 
-export const revalidate = 3600;
+// built at request time: at Docker build the backend is down and the sitemap would be baked in empty
+export const dynamic = 'force-dynamic';
 
 async function fetchBackendSitemap(pathname: string) {
   const rawApiUrl = (process.env.API_URL || 'http://localhost:8000').replace(/\/+$/, '');
