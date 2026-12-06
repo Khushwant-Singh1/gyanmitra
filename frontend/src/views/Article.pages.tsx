@@ -1365,6 +1365,7 @@ export const Article: React.FC<ArticleProps> = ({
                   <Link
                     key={index}
                     to={`/search?q=${encodeURIComponent(tag)}`}
+                    rel="nofollow"
                   >
                     <Badge variant="outline" className="rounded-none px-3.5 py-1.5 border-zinc-200 hover:border-[#e98571] hover:text-[#e98571] hover:bg-[#e98571]/5 transition-colors cursor-pointer text-[11px] font-bold">
                       #{tag}

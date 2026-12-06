@@ -8,7 +8,8 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/administrator/', '/edit/', '/api/'],
+        // /search is noindex; blocking it stops tag links wasting crawl budget
+        disallow: ['/administrator/', '/edit/', '/api/', '/search'],
       },
       {
         userAgent: 'Mediapartners-Google',
