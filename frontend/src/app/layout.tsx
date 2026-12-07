@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   },
   manifest: '/site.webmanifest',
   other: {
-    'google-adsense-account': 'ca-pub-1463940399847759',
+    'google-adsense-account': 'ca-pub-8567546289497546',
     '9634d5fd744c0998f26462f57e8f6da7cd26f5ef': '9634d5fd744c0998f26462f57e8f6da7cd26f5ef',
   },
 };
@@ -84,7 +84,7 @@ export default function RootLayout({
         />
         <script
           async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1463940399847759"
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8567546289497546"
           crossOrigin="anonymous"
         />
       </head>
